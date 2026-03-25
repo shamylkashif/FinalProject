@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shamyl Kashif Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <div class="logo">
+    Shamyl Kashif
+    <div class="contact">
+      <p>✉️ shamyl@example.com</p>
+      <p>📞 +923001234567</p>
+    </div>
+  </div>
+  <ul>
+    <li><a href="#home">🏠</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#recommendations">Recommendations</a></li>
+    <li><a href="#">Home</a></li>
+  </ul>
+</nav>
+
+<!-- About Me -->
+<section id="about">
+    <div class="about-container">
+      <img src="MyProfile.jfif" alt="Profile Image" class="profile-img">
+      <div class="about-text">
+        <h1>Hi, I'm Shamyl Kashif! 👋</h1>
+        <p>I am a full stack developer with experience in frontend and backend technologies. I build responsive websites and apps, integrating APIs and modern frameworks efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- Skills -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-container">
+    <div class="skill-card"><img src="html.jfif" alt="HTML Logo"><p>HTML<br>2 years experience</p></div>
+    <div class="skill-card"><img src="js.png" alt="JavaScript Logo"><p>JavaScript<br>1.5 years experience</p></div>
+    <div class="skill-card"><img src="java.jfif" alt="Java Logo"><p>Java<br>0.5 years experience</p></div>
+    <div class="skill-card"><img src="react.png" alt="React Logo"><p>React<br>1 year experience</p></div>
+    <div class="skill-card"><img src="node.jfif" alt="Node.js Logo"><p>Node.js<br>1 year experience</p></div>
+    <div class="skill-card"><img src="css.jfif" alt="CSS Logo"><p>CSS<br>2 years experience</p></div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="project">
+    <h3>Chatbot</h3>
+    <ul><li>Developed a secure website integrated with chatbot for an automobile client using HTML, CSS, JavaScript.</li></ul>
+    <hr>
+  </div>
+  <div class="project">
+    <h3>Sentiment Analyzer</h3>
+    <ul><li>Developed and deployed a sentiment analyzer for eCommerce review sections using IBM NLU.</li></ul>
+    <hr>
+  </div>
+  <div class="project">
+    <h3>Fashion Website</h3>
+    <ul><li>Created a multi-page website for fashion industry integration with payment gateway.</li></ul>
+    <hr>
+  </div>
+</section>
+
+<!-- Recommendations -->
+<section id="recommendations">
+  <h2>Recommendations</h2>
+  <div class="recommendations-container">
+    <div class="recommendation-card">
+      <p>“Shamyl is a quick learner and grasps key concepts of Web development. He takes initiative and works well in a team.”</p>
+    </div>
+    <div class="recommendation-card">
+      <p>“Working with Shamyl has been an awesome experience. He goes the extra step to make sure everything is correct.”</p>
+    </div>
+    <div class="recommendation-card">
+      <p>“Shamyl is a committed resource with in-depth knowledge. He will be an asset to any organization.”</p>
+    </div>
+  </div>
+
+  <h3>Leave a Recommendation</h3>
+  <input type="text" id="recName" placeholder="Your Name (Optional)">
+  <textarea id="newRec" placeholder="Enter your recommendation here"></textarea>
+  <button onclick="addRecommendation()">Submit</button>
+  <ul id="recommendation-list"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

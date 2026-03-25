@@ -1,0 +1,51 @@
+/* Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+
+/* Navbar */
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background-color:#800080;
+  padding:15px 30px;
+  color:white;
+}
+nav .logo { font-weight:bold; font-size:1.2em; }
+nav .contact { font-weight:normal; font-size:0.9em; margin-top:5px; }
+nav ul { display:flex; list-style:none; }
+nav ul li { margin-left:20px; }
+nav ul li a { color:white; text-decoration:none; }
+nav ul li a:hover { font-weight:bold; text-decoration:underline; }
+
+/* Sections with red border */
+section { padding:50px 20px; border-top:5px solid red; }
+
+/* About Me */
+#about { padding:50px 20px; display:flex; justify-content:center; }
+.about-container { display:flex; align-items:center; max-width:1000px; }
+.profile-img { width:150px; border-radius:50%; margin-right:30px; }
+.about-text h1 { color:#800080; font-size:2em; margin-bottom:15px; }
+.about-text p { font-size:1em; line-height:1.5; }
+
+/* Skills */
+#skills h2 { text-align:center; margin-bottom:30px; }
+.skills-container { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.skill-card { background:white; padding:15px; width:150px; border:1px solid #ccc; border-radius:8px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+.skill-card img { width:50px; margin-bottom:10px; }
+
+/* Projects */
+#projects h2 { text-align:center; margin-bottom:30px; }
+.project { margin-bottom:20px; }
+.project h3 { color:#800080; margin-bottom:10px; }
+.project hr { border:1px solid #ccc; margin-top:10px; }
+
+/* Recommendations */
+#recommendations h2 { text-align:center; margin-bottom:20px; }
+.recommendations-container { display:flex; flex-wrap:wrap; gap:15px; margin-bottom:20px; justify-content:center; }
+.recommendation-card { border:1px solid #ccc; padding:15px; flex:1 1 250px; border-radius:8px; font-style:italic; }
+
+/* Recommendation form */
+#recommendations input, #recommendations textarea { display:block; width:80%; margin:10px auto; padding:8px; }
+#recommendations textarea { height:100px; }
+#recommendations button { padding:8px 15px; background:none; border:1px solid #800080; color:#800080; cursor:pointer; border-radius:5px; display:block; margin:auto; }
+#recommendations button:hover { background:#800080; color:white; }
